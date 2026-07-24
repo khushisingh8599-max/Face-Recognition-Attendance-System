@@ -1,0 +1,5 @@
+faces/
+face_database.pkl
+attendance.csv
+venv/
+__pycache__/
